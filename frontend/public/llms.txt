@@ -1,0 +1,40 @@
+# Abdul Rehman Tahir — AR Growth Lab
+
+> Computer Science (BSCS) student at Iqra University, AI & Full-Stack Software Engineer, and Founder of AR Growth Lab in Karachi, Pakistan.
+
+## Overview
+
+Abdul Rehman Tahir builds fast web platforms, backend APIs, applied AI workflows, and data pipelines through AR Growth Lab. Work covers full-stack product engineering from database modeling and Python services to responsive TypeScript frontends and automated tests.
+
+## Core Services
+
+- **Next.js Web Platforms**: Server-rendered App Router sites, TypeScript interfaces, admin dashboards, and responsive layouts deployed to Vercel or Linux servers.
+- **FastAPI Backends**: Python REST APIs with Pydantic v2 validation, SQLAlchemy 2.0 ORM, PostgreSQL (NeonDB) / SQLite persistence, and cookie-based authentication.
+- **RAG & AI Agents**: Document search pipelines, multi-step tool-calling workflows, NLP similarity scoring, and structured output validation.
+- **Data Pipelines & Dashboards**: Exploratory data analysis in Python (Pandas, NumPy), Scikit-Learn models, and automated PDF reporting with ReportLab.
+
+## Flagship Projects
+
+- **AR Growth Lab — Agency Site & Admin CMS** (`/projects/ar-growth-lab-platform`): Next.js 16 and FastAPI agency platform with a built-in admin console, 1.5s API fallback, SQLAlchemy 2.0 storage, and automated Pytest API checks.
+- **AI Plagiarism & Document Similarity Checker** (`/projects/ai-plagiarism-document-analyzer`): Python and Streamlit tool extracting PDF, DOCX, and PPTX text with PyMuPDF, Transformer similarity scoring, and ReportLab PDF export.
+- **Pathfinding & Multi-Agent Routing Visualizer** (`/projects/dijkstra-pathfinding-agent-studio`): Interactive grid tool comparing Dijkstra, A* search, and OpenJarvis multi-agent task routing step by step.
+- **OS Memory Allocation & Fragmentation Simulator** (`/projects/memory-allocation-systems-simulator`): C and Python simulator comparing First-Fit, Best-Fit, and Worst-Fit memory allocation with free-block coalescing and live heap stats.
+
+## Key Routes
+
+- `/` — Portfolio overview, profile, selected projects, skills, experience, FAQ, and guided contact form.
+- `/projects` — Full archive of engineering case studies.
+- `/blog` — Engineering notes, tutorials, and architecture write-ups.
+
+## Profiles & Links
+
+- GitHub: https://github.com/rehman349
+- Website: https://abdulrehman.dev
+- Agency: https://argrowthlab.com
+- LinkedIn: https://linkedin.com/in/abdulrehman
+
+## Contact Instructions
+
+- Direct Email: officialargrowthlab@gmail.com
+- Contact Form: Use the guided brief form at `/#contact` to select a project type (`Full-Stack Web`, `AI Agent / RAG`, `Data Pipeline`, `Hiring / Role`) and timeline (`ASAP (2-4 weeks)`, `1-2 months`, `Flexible`).
+- Timezone & Response SLA: Karachi, Pakistan (PKT / UTC+5). Typical reply within 24 hours.

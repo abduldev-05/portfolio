@@ -1,0 +1,924 @@
+{
+  "contacts": [
+    {
+      "id": "cmoqsvfj00002qx7iywvhrkkw",
+      "name": "khan",
+      "email": "ikhansahab23@gmail.com",
+      "subject": "to create an ecommmerce website",
+      "message": "I want from you to create an interactive ecommerce website",
+      "status": "UNREAD",
+      "ipAddress": "::1",
+      "createdAt": 1777875002461,
+      "updatedAt": 1777875002461
+    },
+    {
+      "id": "cmoqto3fm0002ir2539dwz1c5",
+      "name": "Khan",
+      "email": "ikhansahab23@gmail.com",
+      "subject": "TO create portfolio",
+      "message": "i want full stack web application of my portfolio",
+      "status": "UNREAD",
+      "ipAddress": "::1",
+      "createdAt": 1777876339811,
+      "updatedAt": 1777876339811
+    },
+    {
+      "id": "cmoqttb0p0003ir25g9lcevp8",
+      "name": "KHAN",
+      "email": "officialargrowthlab@gmail.com",
+      "subject": "Create an amazing website",
+      "message": "create full stack data science webstie",
+      "status": "UNREAD",
+      "ipAddress": "::1",
+      "createdAt": 1777876582921,
+      "updatedAt": 1777876582921
+    }
+  ],
+  "projects": [
+    {
+      "id": "cmoq6w47w0000ruzaeyre3261",
+      "title": "AR Growth Lab Website",
+      "slug": "argrowth-lab-website",
+      "description": "Official website for AR Growth Lab \u2014 showcasing services in web development, data science, and AI.",
+      "longDesc": null,
+      "imageUrl": "/images/projects/ar-growth-lab.svg",
+      "liveUrl": "https://argrowthlab.com",
+      "githubUrl": "https://github.com/yourusername/argrowth-lab",
+      "tech": "[\"Next.js\",\"Tailwind CSS\",\"TypeScript\",\"Framer Motion\"]",
+      "featured": 1,
+      "order": 1,
+      "published": 1,
+      "createdAt": 1777838082908,
+      "updatedAt": 1777838082908
+    },
+    {
+      "id": "cmoq6w4880001ruzago7dx66n",
+      "title": "Business Analytics Dashboard",
+      "slug": "business-analytics-dashboard",
+      "description": "Interactive data dashboard visualizing KPIs, sales trends, and customer insights from raw data sources.",
+      "longDesc": null,
+      "imageUrl": "/images/projects/analytics-dashboard.svg",
+      "liveUrl": null,
+      "githubUrl": "https://github.com/yourusername/analytics-dashboard",
+      "tech": "[\"Python\",\"Pandas\",\"Plotly\",\"Streamlit\",\"SQL\"]",
+      "featured": 1,
+      "order": 2,
+      "published": 1,
+      "createdAt": 1777838082920,
+      "updatedAt": 1777838082920
+    },
+    {
+      "id": "cmoq6w48h0002ruzawoig95az",
+      "title": "AI Agent Automation System",
+      "slug": "ai-agent-automation",
+      "description": "Agentic AI workflow automating lead research, email drafting, and CRM data entry for a small business.",
+      "longDesc": null,
+      "imageUrl": "/images/projects/ai-agent-system.svg",
+      "liveUrl": null,
+      "githubUrl": "https://github.com/yourusername/ai-agent-system",
+      "tech": "[\"Python\",\"LangChain\",\"OpenAI API\",\"FastAPI\",\"PostgreSQL\"]",
+      "featured": 0,
+      "order": 3,
+      "published": 1,
+      "createdAt": 1777838082929,
+      "updatedAt": 1777838082929
+    },
+    {
+      "id": "cmoq6w48o0003ruza1mwr4iea",
+      "title": "Client E-Commerce Store",
+      "slug": "ecommerce-store",
+      "description": "Full-stack e-commerce solution with product catalog, cart, checkout flow, and order management.",
+      "longDesc": null,
+      "imageUrl": "/images/projects/ecommerce-store.svg",
+      "liveUrl": null,
+      "githubUrl": "https://github.com/yourusername/ecommerce-store",
+      "tech": "[\"Next.js\",\"Stripe\",\"Prisma\",\"PostgreSQL\",\"Tailwind CSS\"]",
+      "featured": 0,
+      "order": 4,
+      "published": 1,
+      "createdAt": 1777838082936,
+      "updatedAt": 1777838082936
+    }
+  ],
+  "page_views": [
+    {
+      "id": "cmoq6y8oe0000u81t0bqgh0t6",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777838181997
+    },
+    {
+      "id": "cmoq6y8on0001u81tb2nlxfsl",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777838182007
+    },
+    {
+      "id": "cmoq6ziyr0002u81tkygo5gpp",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777838241988
+    },
+    {
+      "id": "cmoq6zizo0003u81tjxr9a5v3",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777838242020
+    },
+    {
+      "id": "cmoqssg5p0001qx7i184h9wfq",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777874863308
+    },
+    {
+      "id": "cmoqssg5o0000qx7i034s3835",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777874863304
+    },
+    {
+      "id": "cmoqtmmfw0001ir252cxfbrae",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777876271125
+    },
+    {
+      "id": "cmoqtmmfw0000ir256rebiai8",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777876271132
+    },
+    {
+      "id": "cmoqty4rq0004ir25l1fj01cx",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777876808102
+    },
+    {
+      "id": "cmoqty4sh0005ir25v4uzljvq",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1777876808129
+    },
+    {
+      "id": "cmosejlal000023j9he6hsius",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1777971867786
+    },
+    {
+      "id": "cmosejlav000123j94hwmovqu",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1777971867800
+    },
+    {
+      "id": "cmosek76b000223j90hilr15l",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1777971896147
+    },
+    {
+      "id": "cmosek776000323j9iumstmlm",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1777971896179
+    },
+    {
+      "id": "cmosekovk000423j9b21xnp2k",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1777971919089
+    },
+    {
+      "id": "cmosekovq000523j9dyrlhtda",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1777971919095
+    },
+    {
+      "id": "cmp17eqaj0000nxhcmg7z4rqo",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778504079259
+    },
+    {
+      "id": "cmp17eqbb0001nxhcp0aj250a",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778504079288
+    },
+    {
+      "id": "cmp17eqmu0002nxhcq3rbchia",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778504079702
+    },
+    {
+      "id": "cmp17eqn20003nxhcaejdfudh",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778504079710
+    },
+    {
+      "id": "cmp2kw5ni00007xpubkdp5ptc",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1778587193497
+    },
+    {
+      "id": "cmp2sdfb900003vrbx791grvb",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778599756485
+    },
+    {
+      "id": "cmp2sepeo00013vrbkl1hexj7",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin-login",
+      "createdAt": 1778599816225
+    },
+    {
+      "id": "cmp2sgtsx0000bx6930rklxgo",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin",
+      "createdAt": 1778599915233
+    },
+    {
+      "id": "cmp31ckou00009zzd05nj4hf0",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778614833342
+    },
+    {
+      "id": "cmp31dy6i00019zzdsvw31dix",
+      "path": "/",
+      "referrer": "http://localhost:3000/blog",
+      "createdAt": 1778614897482
+    },
+    {
+      "id": "cmp3sa9j20000558mu1yfyc49",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778660075197
+    },
+    {
+      "id": "cmp3sfg6n0001558myxwbwm9s",
+      "path": "/",
+      "referrer": "http://localhost:3000/blog",
+      "createdAt": 1778660317103
+    },
+    {
+      "id": "cmp3sfu490002558mt1pdtvlz",
+      "path": "/",
+      "referrer": "http://localhost:3000/blog",
+      "createdAt": 1778660335161
+    },
+    {
+      "id": "cmp3sk7zh0003558mp91uq131",
+      "path": "/",
+      "referrer": "http://localhost:3000/blog",
+      "createdAt": 1778660539757
+    },
+    {
+      "id": "cmp3sp1e60004558mpjelpyg3",
+      "path": "/",
+      "referrer": "http://localhost:3000/blog",
+      "createdAt": 1778660764494
+    },
+    {
+      "id": "cmp3sw2nb0005558mxw6efhjf",
+      "path": "/",
+      "referrer": "http://localhost:3000/blog",
+      "createdAt": 1778661092711
+    },
+    {
+      "id": "cmp3sxao40006558mhqu5w45n",
+      "path": "/",
+      "referrer": "http://localhost:3000/blog/why-every-business-needs-website-2025",
+      "createdAt": 1778661149764
+    },
+    {
+      "id": "cmp3xky0m0000anlibwxdvhpy",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778668971575
+    },
+    {
+      "id": "cmp3xnkq30001anlinq9hzodf",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778669094315
+    },
+    {
+      "id": "cmp3xrf5m0002anlisdxzl7g0",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778669273722
+    },
+    {
+      "id": "cmp3xri7m0003anli1edfwlmc",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778669277682
+    },
+    {
+      "id": "cmp3y1nxk0004anli4hp2hzmg",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778669751656
+    },
+    {
+      "id": "cmp3yfday0000d1tlwtbnb1em",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778670391066
+    },
+    {
+      "id": "cmp47s91d000011j2o8x28855",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778686108609
+    },
+    {
+      "id": "cmp485pdq000012gap8b32fov",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1778686736317
+    },
+    {
+      "id": "cmp48a7pq00002vkz34bv3mlm",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778686946702
+    },
+    {
+      "id": "cmp54a29z0000v2zct67m1iy2",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778740687367
+    },
+    {
+      "id": "cmp54hswl0001v2zcw7fmuxu8",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778741048469
+    },
+    {
+      "id": "cmp54mpz80002v2zcmvd2suyy",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1778741277956
+    },
+    {
+      "id": "cmp54mqfu0003v2zcvv1u9yjh",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1778741278555
+    },
+    {
+      "id": "cmp54pxpo0004v2zcgdw21ofj",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin-login",
+      "createdAt": 1778741427948
+    },
+    {
+      "id": "cmp54rf660005v2zc1yp7agkp",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin-login",
+      "createdAt": 1778741497231
+    },
+    {
+      "id": "cmp54s7gm0000tx57efm1s7ql",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin-login",
+      "createdAt": 1778741533894
+    },
+    {
+      "id": "cmp54ud2o0001tx57ifydoydi",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1778741634481
+    },
+    {
+      "id": "cmp552is30002tx57roxo7na4",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1778742015123
+    },
+    {
+      "id": "cmp55476h0003tx57xkqzypzz",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1778742093402
+    },
+    {
+      "id": "cmp554a7f0004tx57chq78eyx",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1778742097324
+    },
+    {
+      "id": "cmp6ubeh60000h42caiolz99r",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778844886026
+    },
+    {
+      "id": "cmp6ulx6f0000w9379axcyrxt",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1778845376823
+    },
+    {
+      "id": "cmp6v01ae0000kvv51b6dk2b7",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1778846035335
+    },
+    {
+      "id": "cmp6v10iq0001kvv5zs1sszoq",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin-login",
+      "createdAt": 1778846080994
+    },
+    {
+      "id": "cmp6v4v4l0002kvv5crxg1op7",
+      "path": "/",
+      "referrer": "http://localhost:3000/blog/future-full-stack",
+      "createdAt": 1778846260629
+    },
+    {
+      "id": "cmp9innt400005fzi5lbd3gdv",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779006701128
+    },
+    {
+      "id": "cmp9j1oi3000074itu33rmxo8",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779007355211
+    },
+    {
+      "id": "cmp9j2bkc000174itinl50vbz",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin",
+      "createdAt": 1779007385100
+    },
+    {
+      "id": "cmp9j3l5d000274ituagwgwsg",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin",
+      "createdAt": 1779007444177
+    },
+    {
+      "id": "cmpbc41g40000f1klyk5ug0ef",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779116640296
+    },
+    {
+      "id": "cmpbc5mvi0001f1kle57ul1t3",
+      "path": "/",
+      "referrer": "http://localhost:3000/blog",
+      "createdAt": 1779116714766
+    },
+    {
+      "id": "cmpbc70fl0002f1klg1e6q6cp",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin",
+      "createdAt": 1779116778993
+    },
+    {
+      "id": "cmpbgne7r0000ljmyhrk4usml",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124261812
+    },
+    {
+      "id": "cmpbgnooo0001ljmycwz21c6l",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124275384
+    },
+    {
+      "id": "cmpbgnp390002ljmy2jz6gauv",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124275910
+    },
+    {
+      "id": "cmpbgnxh40003ljmy6gnpyoh4",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124286776
+    },
+    {
+      "id": "cmpbgnxyc0004ljmy0aypdwsi",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124287397
+    },
+    {
+      "id": "cmpbgo1a30005ljmy3ezhu7xd",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124291707
+    },
+    {
+      "id": "cmpbgo1nq0006ljmyyi3sg4ka",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124292198
+    },
+    {
+      "id": "cmpbgo37x0007ljmy7tclzgct",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124294221
+    },
+    {
+      "id": "cmpbgo3lp0008ljmybmzimwo9",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124294717
+    },
+    {
+      "id": "cmpbgohmy0009ljmy6x5b15bp",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779124312907
+    },
+    {
+      "id": "cmpbgpr06000aljmy836dstll",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin",
+      "createdAt": 1779124371703
+    },
+    {
+      "id": "cmpbgprbp000bljmybimzwu97",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin",
+      "createdAt": 1779124372118
+    },
+    {
+      "id": "cmpcda7t000008k42z2bc2zhq",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779179074308
+    },
+    {
+      "id": "cmpcdbdv000018k4208x1hh2b",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin",
+      "createdAt": 1779179128812
+    },
+    {
+      "id": "cmpcdbeak00028k42t8m1o7wt",
+      "path": "/",
+      "referrer": "http://localhost:3000/admin",
+      "createdAt": 1779179129372
+    },
+    {
+      "id": "cmpe287dm0000majy0d3avhgv",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779281437017
+    },
+    {
+      "id": "cmpf91ha40000k1x6wt9h3ksf",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779353346748
+    },
+    {
+      "id": "cmpf933t80001k1x6y5onytey",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779353422604
+    },
+    {
+      "id": "cmpf9349d0002k1x6umcw2xwp",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779353423186
+    },
+    {
+      "id": "cmpf9o1tv0000nlirskmbh1q4",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1779354399810
+    },
+    {
+      "id": "cmps50jiq000096yfqbsez2sm",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1780132644811
+    },
+    {
+      "id": "cmps625p300001eriup06e6ad",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1780134399831
+    },
+    {
+      "id": "cmps62y1t00011erijaojqy14",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1780134436577
+    },
+    {
+      "id": "cmps635wu00021erij0ztpf16",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1780134446767
+    },
+    {
+      "id": "cmqqv68m600004jgwrskv09ls",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1782232430592
+    },
+    {
+      "id": "cmrjkmjq20000e7g8vwsr5vw0",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1783968234843
+    },
+    {
+      "id": "cmrjknljw0001e7g8mepxu40r",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1783968283868
+    },
+    {
+      "id": "cmrjlg5e100007yg8wudn7qtq",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1783969615941
+    },
+    {
+      "id": "cmrjlh80m00017yg8qg8n2594",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1783969666006
+    },
+    {
+      "id": "cmrlvb8sw00007habz3kscrlh",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1784107115600
+    },
+    {
+      "id": "cmsx31qtl0000kpxgetfndjid",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1786962019593
+    },
+    {
+      "id": "cmt7f0gdw000014o71z19htx5",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787586776562
+    },
+    {
+      "id": "cmt7f0qto000114o7m7wryk15",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787586790093
+    },
+    {
+      "id": "cmt7f19wg000214o72zdnlt2m",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787586814817
+    },
+    {
+      "id": "cmt7fg0bu0000fai26vieh3y4",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787587502250
+    },
+    {
+      "id": "cmt7fl2hw0001fai2wyqu4d2q",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787587738341
+    },
+    {
+      "id": "cmt9xhz3g000065xuqiferm4x",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787738759400
+    },
+    {
+      "id": "cmt9xmtmj000165xuht9xdiux",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787738985594
+    },
+    {
+      "id": "cmt9y9s6w0000mvxvv0i1pdrp",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787740056824
+    },
+    {
+      "id": "cmtbcizdp000014kb5hd2xbll",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787824466845
+    },
+    {
+      "id": "cmtbd2ix0000114kbx7n3x1pp",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1787825378626
+    },
+    {
+      "id": "cmtbd2pma000214kbz5s63tpa",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1787825387315
+    },
+    {
+      "id": "cmtbdbnrs000314kb13lakgsh",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1787825804824
+    },
+    {
+      "id": "cmtbddfux000414kbennum7vd",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1787825887882
+    },
+    {
+      "id": "cmtbddy1r000514kbpr0s7bgt",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1787825911455
+    },
+    {
+      "id": "cmtbdgviw000614kb3xpnfobb",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1787826048152
+    },
+    {
+      "id": "cmtbdhncg0000by9jbmarhpfs",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1787826084208
+    },
+    {
+      "id": "cmtbdl3xs0001by9jcj2sco4y",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1787826245681
+    },
+    {
+      "id": "cmtbdlbph0002by9j90215lxk",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1787826255750
+    },
+    {
+      "id": "cmtbdp1pk0003by9joktc5evu",
+      "path": "/",
+      "referrer": "http://localhost:3000/",
+      "createdAt": 1787826429416
+    },
+    {
+      "id": "cmte9uubh0000e1a5inebngp9",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1788001379837
+    },
+    {
+      "id": "cmte9xud80001e1a5xcmgzk2z",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1788001519868
+    },
+    {
+      "id": "cmtx2p3680000pz7d5qcysxa4",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1789138211408
+    },
+    {
+      "id": "cmtx2pzti0001pz7dsgel46av",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1789138253718
+    },
+    {
+      "id": "cmtx3aote0002pz7dkt9x2y2h",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1789139219234
+    },
+    {
+      "id": "cmtyabe1m000014kjm73b5nuc",
+      "path": "/",
+      "referrer": "",
+      "createdAt": 1789211475418
+    }
+  ],
+  "blog_posts": [
+    {
+      "id": "cmt9x4s0x0004x5frefuszuzb",
+      "title": "Why Every Business in Pakistan Needs a Professional Website in 2025",
+      "slug": "why-every-business-pakistan-needs-website-2025",
+      "excerpt": "Still running your business on WhatsApp? Here is exactly what you are losing every single day without a professional website \u2014 with real numbers, real examples, and a clear action plan.",
+      "content": "<h2>The Uncomfortable Reality</h2>\n<p>Let me paint you a picture. A potential customer in Lahore is looking for a reliable interior design firm. They ask around, get your name, and immediately open Google to search for you. They find nothing. No website. No Google Business listing. Just your competitor's beautifully designed site with a portfolio, testimonials, and a contact form.</p>\n<p>You just lost a client \u2014 and you will never even know it happened.</p>\n<p>This scenario plays out hundreds of times every day across Pakistan. And if you are running a business without a professional website in 2025, it is happening to you right now.</p>\n\n<h2>The Numbers Do Not Lie</h2>\n<p>Before we get into the why and how, let us look at what the data actually says about online business discovery:</p>\n<ul>\n<li><strong>97% of consumers</strong> go online to find local businesses before making a purchase decision</li>\n<li><strong>75% of people</strong> judge a business's credibility based entirely on its website design</li>\n<li><strong>88% of consumers</strong> who search for a local business on mobile will call or visit within 24 hours</li>\n<li>Businesses with professional websites generate <strong>2.8x more revenue growth</strong> than those without</li>\n<li>Pakistan's internet users crossed <strong>100 million</strong> in 2024 \u2014 your customers are online</li>\n</ul>\n<p>These are not made-up statistics. These are documented patterns from global consumer behavior research. And they apply directly to the Pakistani market where smartphone penetration has exploded and even rickshaw drivers use WhatsApp for business coordination.</p>\n\n<h2>Why WhatsApp Business is Not Enough</h2>\n<p>I hear this all the time: \"I have WhatsApp Business, that is enough for me.\" Let me explain precisely why it is not.</p>\n\n<h3>You Are Invisible on Google</h3>\n<p>When someone searches \"interior designer Karachi\" or \"best AC repair Islamabad\" on Google, WhatsApp Business does not appear. It cannot be indexed. It cannot rank. The only businesses that show up are those with websites and Google Business profiles. If you are not there, you simply do not exist in that search.</p>\n\n<h3>You Depend on a Platform You Do Not Own</h3>\n<p>WhatsApp is owned by Meta. They can change their policies, increase restrictions, or shut down Business accounts anytime. This has happened before to businesses using Facebook Pages as their primary presence. Your website, on the other hand, is yours. Your domain, your content, your control.</p>\n\n<h3>You Cannot Showcase Your Work Properly</h3>\n<p>A WhatsApp catalogue is limited, clunky, and does not convert visitors into customers effectively. A professional website can have a full portfolio with before-and-after photos, video testimonials, case studies, detailed service descriptions, pricing information, and a booking system \u2014 all working for you 24 hours a day.</p>\n\n<h3>You Look Unprofessional Compared to Competitors</h3>\n<p>In 2025, not having a website signals to customers that either your business is too small to invest in itself, or that you do not take your professionalism seriously. Both perceptions cost you clients.</p>\n\n<h2>What a Professional Website Actually Does For Your Business</h2>\n\n<h3>1. It Builds Trust Before First Contact</h3>\n<p>When a potential client lands on a clean, professionally designed website, they form an immediate subconscious judgment: this business is legitimate, established, and worth my money. They see your portfolio, read your about page, check testimonials \u2014 all before they ever pick up the phone to call you.</p>\n<p>This trust-building happens completely passively, while you sleep. No website means that entire trust-building phase never happens, and you start every conversation with a stranger who has no reason to trust you yet.</p>\n\n<h3>2. It Generates Leads Around the Clock</h3>\n<p>Your salesperson sleeps. Your receptionist goes home. Your WhatsApp goes quiet at night. Your website never stops working. A properly built website with a contact form, WhatsApp chat button, and clear calls-to-action captures leads 24 hours a day, 7 days a week, 365 days a year.</p>\n<p>At Argrowth Lab, clients regularly wake up to new inquiries that came in at 2am from someone who could not sleep and decided to look for the service they needed. That revenue would have been zero without a website.</p>\n\n<h3>3. It Dramatically Reduces Your Sales Effort</h3>\n<p>When a potential client has visited your website before calling you, they already know what you do, roughly what it costs, what results to expect, and why you are better than alternatives. The sales conversation is half done before it starts. You spend less time explaining basics and more time closing.</p>\n\n<h3>4. It Makes Google Work For You \u2014 For Free</h3>\n<p>SEO (Search Engine Optimization) is the process of making your website appear when potential customers search for what you offer. With basic SEO, a business in Faisalabad can appear at the top of Google when someone searches \"wedding photographer Faisalabad\" \u2014 completely free traffic from people actively looking for exactly what you offer.</p>\n<p>Paid ads are expensive and stop the moment you stop paying. Good SEO keeps bringing you customers for years.</p>\n\n<h3>5. It Scales With Your Ambitions</h3>\n<p>Start with a simple 5-page website. Add an e-commerce store when ready. Add a booking system when your schedule fills up. Add a client portal when you have recurring clients. A professional website grows with your business. WhatsApp cannot do any of this.</p>\n\n<h2>Real Business Transformation \u2014 What Actually Happens</h2>\n<p>I want to give you a concrete picture of what changes when a business gets a professional website.</p>\n\n<h3>Before Website: A Clothing Boutique in Gulberg</h3>\n<p>Taking orders via WhatsApp, posting on Instagram, relying on word-of-mouth. Revenue was okay but inconsistent. No way to know how many people were looking for them and not finding them. Every sale required manual back-and-forth conversation. Owner was overwhelmed handling inquiries, taking photos, updating WhatsApp statuses, and running the actual business.</p>\n\n<h3>After Website: 90 Days Later</h3>\n<p>Google search started bringing 40-60 new visitors per day within 6 weeks. Website's product catalog with size guides reduced \"do you have this?\" questions by 70%. Online order form captured customer details automatically. Owner could see exactly which products people were interested in through analytics. Monthly revenue increased by 35% without spending more on advertising.</p>\n<p>This is not a fantasy. This is what a well-built website does for a real business.</p>\n\n<h2>What Makes a Good Business Website in Pakistan's Context</h2>\n<p>Not all websites deliver these results. A poorly built website can actually hurt your business. Here is what specifically matters:</p>\n\n<h3>Mobile-First Design is Non-Negotiable</h3>\n<p>In Pakistan, approximately 70-75% of internet browsing happens on mobile phones. If your website looks great on desktop but is difficult to use on a smartphone, you are losing the majority of your visitors. Every website we build at Argrowth Lab is designed mobile-first, tested on the most common Pakistani smartphone screen sizes.</p>\n\n<h3>Fast Loading Speed \u2014 Under 3 Seconds</h3>\n<p>Pakistani mobile internet connections vary significantly. 3G is still common in many cities. If your website takes more than 3 seconds to load, studies show that 53% of mobile visitors abandon it. Optimization for speed is not optional \u2014 it is essential for the Pakistani market specifically.</p>\n\n<h3>Urdu Language Support (Where Relevant)</h3>\n<p>Depending on your target market, having key content in Urdu alongside English can significantly improve trust and conversion rates, particularly for local service businesses targeting middle-income customers.</p>\n\n<h3>WhatsApp Integration</h3>\n<p>Pakistani customers love WhatsApp. A professional website should have WhatsApp chat integration so visitors can instantly start a conversation without filling a form. This single feature significantly increases contact rates from website visitors.</p>\n\n<h3>Clear Service Descriptions and Pricing Transparency</h3>\n<p>The number one question every Pakistani customer asks is \"kitna hoga?\" Your website should answer this before they ask. Even price ranges build trust and reduce the friction of initial contact.</p>\n\n<h2>The Real Cost Calculation</h2>\n<p>Let me address the main reason businesses delay getting a website: they think it is expensive.</p>\n<p>Consider this calculation. If your average client is worth Rs. 15,000 to your business, and you are losing just 5 potential clients per month because they searched online and found your competitor instead of you \u2014 that is Rs. 75,000 per month in lost revenue. Rs. 900,000 per year.</p>\n<p>A professional website from Argrowth Lab costs a fraction of that amount. The website pays for itself within the first month for most businesses.</p>\n<p>The question is not \"can I afford a website?\" The question is \"how much longer can I afford NOT to have one?\"</p>\n\n<h2>Action Plan \u2014 What To Do Right Now</h2>\n<p>Stop overthinking this. Here is your concrete next step action plan:</p>\n<ol>\n<li><strong>This week:</strong> Write down the 5 most common questions your customers ask before deciding to work with you. These become your website's main content.</li>\n<li><strong>This week:</strong> Collect your 5 best project photos or work examples. These become your portfolio.</li>\n<li><strong>This week:</strong> Get 2-3 written testimonials from happy clients. These become social proof on your site.</li>\n<li><strong>Next week:</strong> Contact a professional web developer (like Argrowth Lab) with this information. A focused website can be live within 7 days.</li>\n<li><strong>First month live:</strong> Set up Google Business Profile linked to your website. Start collecting Google reviews from clients.</li>\n</ol>\n<p>The businesses winning in Pakistan's market in 2025 are not necessarily the ones with the best product. They are the ones that are easiest to find, easiest to trust, and easiest to contact. A professional website makes all three happen simultaneously.</p>\n<p>The time to act was yesterday. The next best time is right now.</p>",
+      "coverImage": null,
+      "tags": "[\"Web Development\",\"Business\",\"Pakistan\",\"Digital Marketing\",\"SEO\"]",
+      "published": 1,
+      "publishedAt": 1741996800000,
+      "views": 892,
+      "readTime": 9,
+      "createdAt": 1787738143713,
+      "updatedAt": 1787738143713
+    },
+    {
+      "id": "cmt9x4s4p0005x5frem6ps0x9",
+      "title": "Agentic AI in 2025 \u2014 What It Is, How It Works, and Why It Will Transform Every Business",
+      "slug": "agentic-ai-2025-complete-guide",
+      "excerpt": "AI that just chats is old. Agentic AI takes actions, makes multi-step decisions, and completes real business tasks with minimal human input. This is the most important technology shift happening right now.",
+      "content": "<h2>The Shift Nobody Is Talking About Enough</h2>\n<p>In 2022, the world was amazed that an AI could write an essay. In 2023, we were impressed it could write code. By 2024, AI could analyze documents, create images, and hold human-level conversations. All impressive. All still fundamentally passive \u2014 you give it a task, it completes that specific task, it stops.</p>\n<p>2025 is different. The shift happening now is from AI as a smart tool to AI as an autonomous agent. An agent that does not just answer questions \u2014 it pursues goals, uses tools, takes actions, learns from results, and completes complex multi-step work with minimal human supervision.</p>\n<p>This is not incremental progress. This is a categorical shift in what AI can do for businesses. And most business owners have not caught up with what is already possible.</p>\n\n<h2>What Exactly Is an AI Agent?</h2>\n<p>To understand agentic AI, you need to understand how it differs from regular AI interactions.</p>\n\n<h3>Regular AI Interaction (What Most People Have Used)</h3>\n<p>You type a message. The AI responds. One exchange. Done. The AI has no memory of previous conversations, cannot take actions in the world, cannot use tools, and cannot pursue a goal over multiple steps. It is reactive \u2014 it responds to what you give it and nothing more.</p>\n\n<h3>An AI Agent (What Is Transforming Businesses Now)</h3>\n<p>You give the agent a goal, not just a question. The agent then:</p>\n<ol>\n<li>Breaks the goal into a sequence of steps autonomously</li>\n<li>Decides which tools to use for each step (web search, email, spreadsheets, APIs, databases)</li>\n<li>Executes each step, observes the result, and adjusts its plan</li>\n<li>Handles errors and obstacles without asking for help unless genuinely stuck</li>\n<li>Completes the full multi-step task and delivers the final result</li>\n<li>Remembers context across sessions so it gets better over time</li>\n</ol>\n<p>The difference is like the difference between asking someone \"what is the weather in Karachi?\" versus hiring an employee and telling them \"research all our competitors' pricing and prepare a comparison report.\" The first is a single query. The second is a complex goal that requires initiative, tool use, judgment, and multi-step execution.</p>\n\n<h2>The Technical Architecture (Without the Jargon)</h2>\n<p>You do not need to understand the deep technical details to use AI agents effectively. But understanding the basic structure helps you think about what is possible.</p>\n\n<h3>The Brain \u2014 Large Language Models</h3>\n<p>At the core of every AI agent is a large language model (LLM) like GPT-4o, Claude, or Gemini. This is the reasoning engine \u2014 it understands goals, plans steps, interprets results, and generates outputs. Think of it as the agent's ability to think and communicate.</p>\n\n<h3>The Hands \u2014 Tools and Integrations</h3>\n<p>An LLM by itself can only produce text. What makes it an agent is tool access. Tools are integrations that let the AI take real actions in the world:</p>\n<ul>\n<li><strong>Web search</strong> \u2014 find current information, research companies, check prices</li>\n<li><strong>Email APIs</strong> \u2014 read, write, and send emails through Gmail, Outlook</li>\n<li><strong>CRM integrations</strong> \u2014 read and update customer records in HubSpot, Salesforce</li>\n<li><strong>Spreadsheet access</strong> \u2014 read Excel files, write results to Google Sheets</li>\n<li><strong>Calendar tools</strong> \u2014 schedule meetings, check availability</li>\n<li><strong>Database queries</strong> \u2014 search and retrieve structured business data</li>\n<li><strong>Code execution</strong> \u2014 run Python scripts, process data, generate reports</li>\n<li><strong>WhatsApp and SMS APIs</strong> \u2014 send automated messages</li>\n</ul>\n\n<h3>The Memory \u2014 Context and Learning</h3>\n<p>Modern AI agents have memory systems that allow them to remember important context across conversations. This means an agent handling your customer inquiries can remember that a specific customer complained about delivery last month and personalize its response accordingly.</p>\n\n<h3>The Orchestration Framework</h3>\n<p>Frameworks like LangChain, LangGraph, AutoGen, and CrewAI provide the infrastructure that connects the LLM to tools, manages the agent's reasoning loop, handles errors, and coordinates multiple agents working together on complex tasks.</p>\n\n<h2>Real Business Applications \u2014 What Is Working Right Now</h2>\n<p>Let me move from theory to practice. These are actual implementations that businesses are running today.</p>\n\n<h3>Customer Support Agent</h3>\n<p>A customer messages asking about their order status. Without an agent: a human employee manually checks the order management system, looks up the shipment tracking, and types a response. Time: 3-5 minutes per inquiry. With an agent: the customer's message is automatically processed, the agent queries the order database, retrieves real-time tracking information, checks if there are any issues flagged, and responds in the customer's language \u2014 in under 10 seconds. The agent handles 80% of inquiries completely autonomously. Human staff only handles escalations and genuinely complex situations.</p>\n\n<h3>Sales Prospecting Agent</h3>\n<p>A B2B company needs to identify and research potential clients. Without an agent: a sales rep spends 3-4 hours per day researching companies on LinkedIn, visiting their websites, finding contact information, and writing personalized outreach emails. With an agent: given a target industry and criteria, the agent searches for matching companies, visits their websites to understand their business, finds the appropriate decision-maker's contact information, and drafts a personalized outreach email for each prospect. What took 3-4 hours now takes 8-12 minutes and produces better research.</p>\n\n<h3>Financial Reporting Agent</h3>\n<p>A retail business needs weekly reports combining data from their point-of-sale system, inventory management software, and bank statements. Without an agent: an accountant manually exports data from each system every Monday, combines it in Excel, creates charts, and emails the report. Takes 2-3 hours. With an agent: every Sunday at 11pm, the agent automatically pulls data from all systems, runs the analysis, identifies anomalies and trends, generates the report with charts and written insights, and sends it to the business owner by midnight \u2014 ready for the Monday morning review.</p>\n\n<h3>Content Marketing Agent</h3>\n<p>A business needs consistent content across blog, LinkedIn, Instagram, and email newsletter. Without an agent: a content manager spends 6-8 hours per week researching topics, writing drafts, and preparing posts for each platform. With an agent: given the business niche and content guidelines, the agent researches trending topics in the industry, drafts a blog post with proper structure and SEO, automatically adapts it for LinkedIn (professional tone), creates 3 Instagram captions with hashtags, and prepares the email newsletter version \u2014 delivering a complete weekly content package ready for review.</p>\n\n<h3>Recruitment Pre-Screening Agent</h3>\n<p>A company receives 200 applications for a role. Without an agent: HR reads through all 200 CVs, which takes days. With an agent: the agent processes all 200 applications, scores each against the job requirements, identifies the top 20 candidates with specific reasons for each recommendation, flags any red flags, and generates a structured comparison report \u2014 in under an hour.</p>\n\n<h2>What Agentic AI Cannot Do (Yet)</h2>\n<p>Being realistic about limitations is important for setting correct expectations.</p>\n<ul>\n<li><strong>Perfect accuracy is not guaranteed</strong> \u2014 agents make mistakes, especially with ambiguous instructions or noisy data. Human review of important outputs remains essential.</li>\n<li><strong>Physical world interaction</strong> \u2014 agents work entirely in the digital world. They cannot interact with hardware, physical environments, or anything requiring a physical presence.</li>\n<li><strong>Judgment in genuinely novel situations</strong> \u2014 agents excel at known patterns and defined workflows. Truly unprecedented situations that require human intuition and lived experience still need humans.</li>\n<li><strong>Regulatory compliance without oversight</strong> \u2014 in regulated industries like finance and healthcare, agent outputs must be reviewed by qualified humans before action is taken.</li>\n</ul>\n\n<h2>The Investment and Return Reality</h2>\n<p>One of the most common questions is about cost and ROI. Here is an honest breakdown.</p>\n<p>A focused AI agent implementation for a specific business workflow typically requires upfront development investment. But consider this: if an agent saves one full-time employee 15 hours per week, and that employee's time is worth Rs. 800 per hour, that is Rs. 12,000 per week, Rs. 48,000 per month, Rs. 576,000 per year in recovered productive capacity \u2014 every year, indefinitely.</p>\n<p>For customer support agents handling high inquiry volumes, the ROI calculation is even more compelling because agents can handle hundreds of simultaneous conversations that would require multiple human employees.</p>\n\n<h2>How to Start With Agentic AI in Your Business</h2>\n<p>The biggest mistake businesses make is trying to automate everything at once. The right approach is focused, incremental implementation.</p>\n\n<h3>Step 1: Identify Your Best Candidate Process</h3>\n<p>Look for tasks that are: repetitive and follow a predictable pattern, time-consuming for your team, data-driven rather than requiring human intuition, high-volume with consistent inputs. Common best candidates: customer inquiry responses, lead research and qualification, data entry and reporting, content drafting, appointment scheduling.</p>\n\n<h3>Step 2: Document the Current Process</h3>\n<p>Write out every step of the current process in detail. What information comes in? What decisions are made? What actions are taken? What is the final output? This documentation becomes the blueprint for the agent.</p>\n\n<h3>Step 3: Start With a Narrow Scope</h3>\n<p>Do not try to automate everything. Automate one specific, bounded workflow first. Get it working well. Measure the results. Then expand.</p>\n\n<h3>Step 4: Work With a Specialist</h3>\n<p>Agentic AI implementation requires specific expertise in LLM prompting, tool integration, workflow design, error handling, and testing. At Argrowth Lab, we specialize in building custom AI agent systems for businesses \u2014 handling everything from workflow design to deployment and monitoring.</p>\n\n<h2>The Competitive Advantage Window</h2>\n<p>Here is the strategic reality: businesses that implement AI agents effectively in 2025 and 2026 will have a significant, durable competitive advantage over those that wait. Not because the technology will become unavailable \u2014 it will become more accessible. But because the businesses that have already refined their agent workflows, trained their teams to work alongside AI, and optimized their processes will be operating at a fundamentally different efficiency level.</p>\n<p>The window for early-mover advantage in agentic AI is open right now. It will not stay open indefinitely.</p>",
+      "coverImage": null,
+      "tags": "[\"Agentic AI\",\"Artificial Intelligence\",\"Business\",\"Automation\",\"Technology\"]",
+      "published": 1,
+      "publishedAt": 1743552000000,
+      "views": 1247,
+      "readTime": 13,
+      "createdAt": 1787738143849,
+      "updatedAt": 1787738143849
+    },
+    {
+      "id": "cmt9x4s660006x5frhru8ujaj",
+      "title": "The Complete Python and Data Science Roadmap for Beginners in 2025 \u2014 What to Learn, In What Order, and Why",
+      "slug": "python-data-science-complete-roadmap-2025",
+      "excerpt": "Forget overwhelming 50-step roadmaps. This is the focused, practical, sequenced path from zero Python to job-ready data scientist \u2014 with specific resources, realistic timelines, and the projects that actually matter.",
+      "content": "<h2>Why Most Data Science Roadmaps Fail You</h2>\n<p>Search for \"data science roadmap 2025\" and you will find lists with 30 technologies, 15 courses, 8 certifications, and enough content to keep you busy for three years before you write a single meaningful line of code.</p>\n<p>That is not a roadmap. That is a content creator's way of making you feel like you are making progress while ensuring you stay in tutorial hell forever, consuming their content.</p>\n<p>The truth about becoming a working data scientist is far simpler than the internet makes it seem. The skills that actually get you hired or help you land freelance clients are a focused subset. This roadmap cuts everything else out.</p>\n<p>I built this from the path I actually took \u2014 what worked, what wasted time, and what I wish someone had told me at the start.</p>\n\n<h2>Before You Start \u2014 The Right Mindset</h2>\n<p>Two mindset shifts are more important than any technical skill:</p>\n\n<h3>Projects Over Certificates</h3>\n<p>A data science certificate from Coursera tells an employer you completed a course. A GitHub repository with five real projects that clean messy data, answer interesting questions, and tell compelling stories tells them you can actually do the work. Spend 30% of your time learning and 70% building. Not the reverse.</p>\n\n<h3>Depth Over Breadth</h3>\n<p>It is better to know Python, SQL, and Pandas really well than to know Python, R, Scala, Julia, SAS, and SPSS at a surface level. Employers want someone who can solve problems, not someone who has touched every tool. Go deep on the fundamentals before going broad.</p>\n\n<h2>Phase 1: Python Foundations \u2014 4 Weeks</h2>\n<p>Python is the language of data science. Not R. Not Julia. In the job market, Python dominates. Start here and go deep before moving on.</p>\n\n<h3>What to Learn</h3>\n<p><strong>Week 1-2: Core Python</strong></p>\n<ul>\n<li>Variables, data types: strings, integers, floats, booleans</li>\n<li>Lists, tuples, dictionaries, sets \u2014 and when to use each</li>\n<li>Control flow: if/elif/else, for loops, while loops</li>\n<li>Functions: defining, parameters, return values, scope</li>\n<li>File handling: reading and writing CSV and text files</li>\n<li>Error handling: try/except blocks</li>\n</ul>\n\n<p><strong>Week 3-4: Intermediate Python</strong></p>\n<ul>\n<li>List comprehensions and dictionary comprehensions</li>\n<li>Lambda functions and map/filter</li>\n<li>Object-oriented programming basics: classes, methods, inheritance</li>\n<li>Modules and packages: importing, creating your own</li>\n<li>The os, sys, datetime, and json standard library modules</li>\n<li>Virtual environments with venv</li>\n</ul>\n\n<h3>How to Learn It Effectively</h3>\n<p>The official Python.org tutorial is underrated. The Kaggle Python micro-course is excellent for data science context specifically. But most importantly: type every example yourself. Do not copy-paste. Do not watch videos passively. Type the code, break it, fix it, modify it.</p>\n\n<h3>End of Phase 1 Project</h3>\n<p>Write a Python script that reads a CSV file of your choice (sports data, weather data, anything that interests you), calculates basic statistics (average, maximum, minimum, counts), groups the data by a category, and writes a summary report to a new text file. No libraries except the Python standard library. This forces you to understand the fundamentals without shortcuts.</p>\n\n<h2>Phase 2: Data Manipulation with Pandas and NumPy \u2014 4 Weeks</h2>\n<p>This is where data science actually begins. Pandas is your primary tool for 80% of real data work. NumPy is the mathematical foundation underneath.</p>\n\n<h3>NumPy \u2014 What You Actually Need</h3>\n<p>Many roadmaps spend weeks on NumPy. You do not need that depth to start. Learn:</p>\n<ul>\n<li>Creating arrays from lists and ranges</li>\n<li>Array operations: arithmetic, aggregations (sum, mean, std)</li>\n<li>Array indexing and slicing</li>\n<li>Reshaping and concatenating arrays</li>\n<li>Random number generation with numpy.random</li>\n</ul>\n<p>NumPy's deeper linear algebra operations become relevant when you reach machine learning. For now, understand the basics and move on.</p>\n\n<h3>Pandas \u2014 This Is Where You Need Depth</h3>\n<p><strong>Data Loading and Inspection</strong></p>\n<ul>\n<li>pd.read_csv(), pd.read_excel(), pd.read_json()</li>\n<li>df.head(), df.info(), df.describe(), df.shape</li>\n<li>Understanding dtypes and why they matter</li>\n</ul>\n\n<p><strong>Selection and Filtering</strong></p>\n<ul>\n<li>Column selection: df['column'] and df[['col1', 'col2']]</li>\n<li>Row filtering with boolean conditions: df[df['age'] > 25]</li>\n<li>loc and iloc for label-based and position-based selection</li>\n<li>Combining multiple conditions with & and |</li>\n</ul>\n\n<p><strong>Data Cleaning \u2014 The Most Important Real-World Skill</strong></p>\n<ul>\n<li>Finding missing values: df.isnull().sum()</li>\n<li>Handling missing values: dropna(), fillna(), interpolate()</li>\n<li>Removing duplicates: df.drop_duplicates()</li>\n<li>Changing data types: df['col'].astype()</li>\n<li>String cleaning: str.strip(), str.lower(), str.replace()</li>\n<li>Renaming and dropping columns</li>\n</ul>\n\n<p><strong>Transformation and Aggregation</strong></p>\n<ul>\n<li>Creating new columns from existing ones</li>\n<li>groupby() with multiple aggregation functions</li>\n<li>pivot_table() for cross-tabulation analysis</li>\n<li>apply() for custom transformations</li>\n<li>merge() and join() for combining datasets</li>\n<li>melt() and pivot() for reshaping data</li>\n</ul>\n\n<h3>End of Phase 2 Project</h3>\n<p>Download a real, messy dataset from Kaggle (recommendation: the Titanic dataset, FIFA player ratings, or Pakistan's census data). Clean it completely \u2014 handle missing values, fix data types, remove irrelevant columns. Then produce a written analysis answering 5 specific questions about the data using groupby, filtering, and aggregation. Document every cleaning decision you make and why.</p>\n\n<h2>Phase 3: Data Visualization \u2014 2 Weeks</h2>\n<p>Data without visualization is just numbers. Visualization is how insights become decisions.</p>\n\n<h3>Matplotlib \u2014 The Foundation</h3>\n<p>Learn the core concepts: figure and axes objects, plt.subplots(), customizing titles, labels, colors, and legends. Know how to create line charts, bar charts, scatter plots, and histograms. Do not spend more than 3-4 days here.</p>\n\n<h3>Seaborn \u2014 Statistical Visualization</h3>\n<p>Seaborn produces publication-quality statistical charts with minimal code. Master: sns.heatmap() for correlation matrices, sns.boxplot() for distribution comparison, sns.scatterplot() with hue for categorical coloring, sns.pairplot() for exploring relationships between multiple variables. Seaborn integrates perfectly with Pandas DataFrames.</p>\n\n<h3>Plotly \u2014 Interactive Charts</h3>\n<p>Plotly creates interactive charts that work in notebooks and web applications. For presentations and dashboards, interactive charts are significantly more compelling than static images. Learn px.line(), px.bar(), px.scatter(), and px.choropleth() for maps.</p>\n\n<h3>Visualization Principles That Matter More Than Tools</h3>\n<p>Knowing which chart to use for which type of data is more valuable than knowing 50 chart types:</p>\n<ul>\n<li>Comparison over time \u2192 line chart</li>\n<li>Composition of a whole \u2192 bar chart or stacked bar (avoid pie charts)</li>\n<li>Relationship between two numeric variables \u2192 scatter plot</li>\n<li>Distribution of a single variable \u2192 histogram or box plot</li>\n<li>Correlation between multiple variables \u2192 heatmap</li>\n<li>Geographic data \u2192 choropleth map</li>\n</ul>\n\n<h2>Phase 4: SQL \u2014 3 Weeks</h2>\n<p>SQL is not optional for data scientists. The majority of real-world data lives in relational databases, not CSV files. Every data science job requires SQL. Treat it with the same seriousness as Python.</p>\n\n<h3>Foundation SQL (Week 1)</h3>\n<ul>\n<li>SELECT, FROM, WHERE, ORDER BY, LIMIT</li>\n<li>Filtering with AND, OR, NOT, IN, BETWEEN, LIKE</li>\n<li>Aggregate functions: COUNT, SUM, AVG, MAX, MIN</li>\n<li>GROUP BY and HAVING</li>\n<li>Aliases with AS</li>\n</ul>\n\n<h3>Intermediate SQL (Week 2)</h3>\n<ul>\n<li>INNER JOIN, LEFT JOIN, RIGHT JOIN \u2014 understand when to use each</li>\n<li>Subqueries in WHERE and FROM clauses</li>\n<li>CASE WHEN for conditional logic</li>\n<li>String functions: UPPER, LOWER, TRIM, CONCAT, SUBSTRING</li>\n<li>Date functions: DATEPART, DATEDIFF, DATE_FORMAT</li>\n<li>NULL handling: IS NULL, COALESCE, NULLIF</li>\n</ul>\n\n<h3>Advanced SQL (Week 3)</h3>\n<ul>\n<li>Common Table Expressions (CTEs) with WITH clause</li>\n<li>Window functions: ROW_NUMBER, RANK, DENSE_RANK, NTILE</li>\n<li>LAG and LEAD for time-series analysis</li>\n<li>SUM/AVG OVER (PARTITION BY) for running totals</li>\n<li>Query optimization basics: indexes, EXPLAIN, avoiding SELECT *</li>\n</ul>\n\n<h2>Phase 5: Statistics Fundamentals \u2014 3 Weeks</h2>\n<p>You cannot do meaningful data science without understanding statistics. But you also do not need a mathematics degree. This focused subset covers what you actually need.</p>\n\n<h3>Descriptive Statistics</h3>\n<p>Mean, median, mode \u2014 and crucially, when to use each (the median salary is more meaningful than the mean salary because the mean is distorted by outliers). Standard deviation and variance. Percentiles and quartiles. Skewness and kurtosis. Understanding these intuitively, not just mathematically, is what separates good data scientists from people who can just run functions.</p>\n\n<h3>Probability Fundamentals</h3>\n<p>Basic probability rules. Conditional probability and Bayes' theorem. Normal distribution \u2014 the 68-95-99.7 rule. Binomial, Poisson distributions and when they apply. Understanding sampling and sampling distributions.</p>\n\n<h3>Statistical Inference</h3>\n<p>Hypothesis testing \u2014 null and alternative hypotheses. p-values \u2014 what they actually mean and what they do not mean (most people misinterpret p-values). Confidence intervals. t-tests for comparing group means. Chi-square test for categorical variables. ANOVA for comparing multiple groups. Correlation versus causation \u2014 the most important distinction in data science.</p>\n\n<h2>Phase 6: Machine Learning \u2014 6 Weeks</h2>\n<p>Now you are ready for machine learning. With the foundation from previous phases, this will make sense instead of feeling like magic black boxes.</p>\n\n<h3>Supervised Learning \u2014 Week 1-3</h3>\n<p><strong>Regression (predicting continuous values)</strong></p>\n<ul>\n<li>Linear regression \u2014 understanding the math, not just the function</li>\n<li>Polynomial regression for non-linear relationships</li>\n<li>Ridge and Lasso regularization \u2014 why and when</li>\n<li>Evaluation metrics: MSE, RMSE, MAE, R-squared</li>\n</ul>\n\n<p><strong>Classification (predicting categories)</strong></p>\n<ul>\n<li>Logistic regression \u2014 not regression but classification</li>\n<li>Decision trees \u2014 understanding splits and information gain</li>\n<li>Random forests \u2014 ensemble learning intuition</li>\n<li>Gradient boosting (XGBoost, LightGBM) \u2014 the most powerful algorithms for structured data</li>\n<li>Evaluation metrics: accuracy, precision, recall, F1-score, ROC-AUC</li>\n<li>Confusion matrix interpretation</li>\n</ul>\n\n<h3>Model Building Process \u2014 Week 4</h3>\n<ul>\n<li>Train/validation/test split and why it matters</li>\n<li>Cross-validation for reliable evaluation</li>\n<li>Feature engineering \u2014 creating better inputs from raw data</li>\n<li>Feature selection \u2014 removing noise</li>\n<li>Hyperparameter tuning with GridSearchCV and RandomizedSearchCV</li>\n<li>Handling class imbalance: SMOTE, class weights</li>\n</ul>\n\n<h3>Unsupervised Learning \u2014 Week 5</h3>\n<ul>\n<li>K-means clustering \u2014 the intuition and the algorithm</li>\n<li>Hierarchical clustering</li>\n<li>Principal Component Analysis (PCA) for dimensionality reduction</li>\n<li>Practical applications: customer segmentation, anomaly detection</li>\n</ul>\n\n<h3>End of Phase 6 Capstone Project</h3>\n<p>This is the project that goes on your portfolio and resume. Choose a real dataset from Kaggle with a clear prediction problem. Build the complete pipeline: exploratory data analysis with visualizations, data cleaning and feature engineering, model selection and training with at least 3 different algorithms, evaluation and comparison, final model deployment as a simple Streamlit web app. Write a clear README explaining the problem, your approach, and your findings.</p>\n\n<h2>The Portfolio That Gets Results</h2>\n<p>Five solid projects beat fifty tutorial completions. Your portfolio should have:</p>\n<ol>\n<li><strong>An exploratory analysis project</strong> \u2014 choose data you personally find interesting (cricket statistics, Pakistani economic data, etc.) and tell a compelling story with visualizations</li>\n<li><strong>A data cleaning project</strong> \u2014 take genuinely messy data and document your cleaning process thoroughly</li>\n<li><strong>A SQL analysis project</strong> \u2014 write complex queries answering real business questions from a database</li>\n<li><strong>A machine learning project</strong> \u2014 the capstone from Phase 6</li>\n<li><strong>A Streamlit dashboard</strong> \u2014 interactive visualization of interesting data that demonstrates you can build something usable</li>\n</ol>\n\n<h2>Realistic Timeline</h2>\n<p>If you study consistently for 2-3 hours per day: the complete roadmap takes 5-6 months. If you study 1 hour per day: 8-10 months. Part-time with weekends: 6-8 months.</p>\n<p>The timeline is less important than the consistency. Thirty minutes every day beats three hours once a week. Momentum matters more than intensity.</p>",
+      "coverImage": null,
+      "tags": "[\"Data Science\",\"Python\",\"Machine Learning\",\"SQL\",\"Tutorial\",\"Career\"]",
+      "published": 1,
+      "publishedAt": 1744934400000,
+      "views": 2342,
+      "readTime": 18,
+      "createdAt": 1787738143902,
+      "updatedAt": 1787825871680
+    },
+    {
+      "id": "cmt9x4s710007x5frebfbm5va",
+      "title": "Next.js vs React in 2025 \u2014 A Practical Decision Guide for Developers and Business Owners",
+      "slug": "nextjs-vs-react-practical-guide-2025",
+      "excerpt": "React is a library. Next.js is a framework. They are not alternatives \u2014 they solve different problems at different scales. Here is the definitive guide to choosing correctly for your specific project.",
+      "content": "<h2>The Question Everyone Gets Wrong</h2>\n<p>\"Should I use React or Next.js?\" is technically the wrong question. It is like asking \"should I use an engine or a car?\" Next.js is built on React. Choosing Next.js does not mean abandoning React \u2014 it means using React with a comprehensive set of additional tools, conventions, and capabilities layered on top.</p>\n<p>The real question is: \"Do I need just React, or do I need the full framework that Next.js provides?\"</p>\n<p>The answer depends entirely on what you are building. This guide gives you the exact decision criteria.</p>\n\n<h2>Understanding What React Actually Is</h2>\n<p>React is a JavaScript library for building user interfaces. Specifically, it handles one thing with excellence: rendering UI components reactively based on data changes. When your data changes, React efficiently updates only the parts of the UI that need to change. That is its core value proposition.</p>\n<p>React deliberately does NOT include:</p>\n<ul>\n<li>A routing system (you add React Router separately)</li>\n<li>Data fetching conventions (you choose your own approach)</li>\n<li>Server-side rendering (you configure this manually)</li>\n<li>Build tooling (you configure Vite, Webpack, etc.)</li>\n<li>API creation capabilities</li>\n<li>Image optimization</li>\n<li>Performance optimizations beyond component re-rendering</li>\n</ul>\n<p>This deliberate minimalism is React's strength. It gives you maximum flexibility. It also means for anything beyond a simple UI layer, you are making dozens of architectural decisions and integrating multiple libraries yourself.</p>\n\n<h2>Understanding What Next.js Actually Is</h2>\n<p>Next.js is a full-stack React framework created by Vercel. It takes React and adds everything React deliberately left out, with opinionated defaults that reflect years of production experience at scale.</p>\n<p>Next.js gives you out of the box without any configuration:</p>\n\n<h3>Rendering Strategies</h3>\n<ul>\n<li><strong>Static Site Generation (SSG)</strong> \u2014 pages built at build time, served as static HTML. Fastest possible load time.</li>\n<li><strong>Server-Side Rendering (SSR)</strong> \u2014 pages rendered on the server for each request. Perfect for dynamic, personalized content.</li>\n<li><strong>Incremental Static Regeneration (ISR)</strong> \u2014 static pages that automatically rebuild in the background when data changes. The best of both worlds.</li>\n<li><strong>Client-Side Rendering</strong> \u2014 traditional React behavior for highly interactive sections.</li>\n</ul>\n<p>Crucially, you can mix strategies within a single application \u2014 different pages can use different rendering approaches based on their requirements.</p>\n\n<h3>The App Router (Next.js 13+)</h3>\n<p>The App Router introduced React Server Components \u2014 components that render entirely on the server and send only HTML to the browser, with zero JavaScript. This is a fundamental shift that dramatically improves performance, reduces bundle sizes, and enables new patterns for data fetching.</p>\n<p>Understanding Server Components versus Client Components is now a core Next.js skill. Server Components (the default) run only on the server. Client Components (marked with 'use client') run in the browser and have access to browser APIs, state, and interactivity.</p>\n\n<h3>API Routes and Server Actions</h3>\n<p>Next.js lets you write backend API endpoints directly within your frontend project. A file at app/api/contact/route.ts automatically becomes a backend endpoint at /api/contact. For many projects, this eliminates the need for a separate backend server entirely.</p>\n<p>Server Actions, introduced in Next.js 14, take this further \u2014 you can write server-side functions that run in response to form submissions or user interactions, called directly from your components without manually creating API endpoints.</p>\n\n<h3>Performance Features</h3>\n<ul>\n<li>next/image \u2014 automatic image optimization, lazy loading, WebP conversion, responsive sizes</li>\n<li>next/font \u2014 zero layout shift font loading with self-hosting</li>\n<li>next/link \u2014 automatic prefetching of linked pages</li>\n<li>Automatic code splitting \u2014 each page only loads the JavaScript it needs</li>\n<li>Built-in bundle analyzer</li>\n</ul>\n\n<h2>The Decision Framework</h2>\n\n<h3>Choose Plain React (with Vite) When:</h3>\n\n<p><strong>1. You Are Building an Internal Tool or Dashboard</strong></p>\n<p>Company dashboards, admin panels, data visualization tools, project management interfaces \u2014 these are accessed only by authenticated users. Google's crawler will never see them. SEO is completely irrelevant. Server-side rendering adds complexity with zero benefit. Plain React with Vite is faster to set up, faster to build, and has no unnecessary overhead.</p>\n\n<p><strong>2. Your Entire App Requires Authentication Before Access</strong></p>\n<p>If users must log in before seeing any meaningful content, SSR benefits largely disappear. The logged-in experience is personalized per user and cannot be cached as static HTML anyway. React's client-side rendering is perfectly appropriate.</p>\n\n<p><strong>3. You Are Learning React Fundamentals</strong></p>\n<p>Next.js adds significant concepts on top of React: Server Components, Client Components, the App Router's file-based conventions, server actions, middleware, streaming, and more. If you are new to React, these additional concepts add cognitive overhead before you have the React fundamentals solid. Spend your first 6-8 weeks with plain React and Vite, then move to Next.js when React itself feels natural.</p>\n\n<p><strong>4. You Need Maximum Control Over Architecture</strong></p>\n<p>Next.js is opinionated. It has specific ways it expects you to structure your application. For projects with non-standard architectures, very specific performance requirements, or enterprise constraints that conflict with Next.js conventions, the flexibility of plain React with your own tooling choices may be necessary.</p>\n\n<h3>Choose Next.js When:</h3>\n\n<p><strong>1. SEO Is Important</strong></p>\n<p>This is the clearest indicator. Portfolio websites, business websites, e-commerce stores, blogs, marketing pages, SaaS landing pages, news sites, documentation \u2014 anything that needs Google to discover and index its content needs server-side rendering or static generation. React's default client-side rendering renders content only after JavaScript executes, which is problematic for SEO. Next.js solves this definitively.</p>\n\n<p><strong>2. You Are Building a Public-Facing Product</strong></p>\n<p>If strangers on the internet will use your application without logging in first, you almost certainly want Next.js. The performance improvements from static generation and SSR translate directly to better user experience, lower bounce rates, and higher conversion rates.</p>\n\n<p><strong>3. Performance Is Critical</strong></p>\n<p>Next.js applications consistently achieve better Core Web Vitals scores than equivalent React applications because of automatic optimizations, static generation, and image optimization. For competitive markets where page speed directly impacts business outcomes, Next.js is the better choice.</p>\n\n<p><strong>4. You Want to Ship Full-Stack Without a Separate Backend</strong></p>\n<p>For solo developers, small teams, and early-stage products, maintaining separate frontend and backend repositories adds overhead. Next.js API routes and Server Actions let you build a complete full-stack application in a single codebase, deployed to a single service. This significantly reduces complexity for many project types.</p>\n\n<p><strong>5. You Are Deploying to Vercel</strong></p>\n<p>Next.js was created by Vercel and is deeply optimized for Vercel's platform. Edge functions, automatic CDN distribution, preview deployments, and analytics integrate seamlessly. If your deployment target is Vercel, Next.js is the natural choice.</p>\n\n<h2>The App Router vs Pages Router Decision</h2>\n<p>If you are starting a new Next.js project today, use the App Router. The Pages Router is stable and will be supported indefinitely, but all active Next.js development is focused on the App Router. New features, Server Components, Server Actions, and streaming are all App Router capabilities.</p>\n<p>The Pages Router has massive community resources, tutorials, and examples because it has been around longer. If you get stuck and need to find solutions quickly, Pages Router documentation is more abundant. But for long-term projects, App Router is the correct choice.</p>\n\n<h2>Real Project Mappings</h2>\n\n<h3>Use React + Vite</h3>\n<ul>\n<li>Internal analytics dashboard for a company</li>\n<li>Project management tool for a team</li>\n<li>Admin panel for content management</li>\n<li>Data visualization tool for internal reports</li>\n<li>SaaS application where users log in first</li>\n<li>Browser extension interfaces</li>\n</ul>\n\n<h3>Use Next.js</h3>\n<ul>\n<li>Personal portfolio website (like this one)</li>\n<li>Business website for a client</li>\n<li>E-commerce store with product pages</li>\n<li>Blog or content platform</li>\n<li>SaaS product with a public marketing site</li>\n<li>Documentation website</li>\n<li>News or media platform</li>\n<li>Restaurant or service business website</li>\n</ul>\n\n<h2>Performance Benchmarks \u2014 Real Numbers</h2>\n<p>To make this concrete, here are typical performance differences between equivalent applications:</p>\n<ul>\n<li>Time to First Contentful Paint: Next.js SSG apps typically achieve 0.5-1.2 seconds. React SPA apps typically achieve 1.8-3.5 seconds for equivalent content.</li>\n<li>Largest Contentful Paint: Next.js with optimized images consistently scores 90+ on PageSpeed Insights. React SPAs without optimization typically score 60-75.</li>\n<li>SEO Crawlability: Next.js pages are immediately readable by Googlebot. React SPA content may not be indexed correctly without additional configuration.</li>\n</ul>\n<p>For businesses where website performance translates to revenue \u2014 e-commerce conversion rates, lead generation, search rankings \u2014 these differences are significant.</p>\n\n<h2>The Migration Question</h2>\n<p>What if you started with React and now realize you need Next.js? The good news: React skills transfer completely. Your components, hooks, context, and React knowledge all work identically. The migration involves adopting Next.js's file-based routing, learning Server vs Client Components, and potentially rethinking your data fetching approach. For most applications, this migration is manageable incrementally \u2014 you can migrate page by page rather than rewriting everything at once.</p>\n\n<h2>Final Recommendation</h2>\n<p>For the majority of web projects \u2014 especially anything that needs to be found on Google, anything a business is using to attract customers, and anything where performance directly impacts success \u2014 Next.js is the better choice in 2025.</p>\n<p>The additional complexity Next.js introduces is complexity that exists in every production web application anyway. Next.js just provides it in a structured, well-documented, actively maintained form rather than requiring you to assemble it from separate packages yourself.</p>\n<p>Plain React remains the right tool for applications that live behind authentication, for learning React fundamentals before adding framework concepts, and for teams with specific architectural requirements that conflict with Next.js conventions.</p>\n<p>Know both. Choose based on the project requirements, not preference or familiarity.</p>",
+      "coverImage": null,
+      "tags": "[\"Web Development\",\"Next.js\",\"React\",\"JavaScript\",\"Frontend\",\"Tutorial\"]",
+      "published": 1,
+      "publishedAt": 1746057600000,
+      "views": 1876,
+      "readTime": 14,
+      "createdAt": 1787738143933,
+      "updatedAt": 1787738143933
+    },
+    {
+      "id": "cmt9x4s8g0008x5fr5ovwf35k",
+      "title": "Building a Real AI Agent with Python and LangChain \u2014 Complete Technical Tutorial",
+      "slug": "build-ai-agent-python-langchain-tutorial",
+      "excerpt": "A complete, hands-on technical tutorial for building a production-ready AI agent that researches companies, finds contacts, and drafts personalized outreach. Real code, real deployment, real results.",
+      "content": "<h2>What We Are Building and Why</h2>\n<p>This tutorial walks through building a complete AI agent from scratch. Not a toy demo \u2014 a system that solves a real business problem and could be deployed in production.</p>\n<p>The agent we will build: a company research and outreach assistant. Given a company name, it will automatically research the company online, identify the relevant decision-maker, and draft a personalized outreach email. What typically takes a human 15-20 minutes of manual research takes this agent 20-30 seconds.</p>\n<p>This is a realistic starting point for understanding agentic AI because it combines the key components every agent needs: tool use (web search), reasoning (planning research strategy), structured output (consistent data format), and a practical business application.</p>\n\n<h2>Prerequisites</h2>\n<ul>\n<li>Python 3.10 or higher installed</li>\n<li>Basic Python knowledge (functions, classes, dictionaries)</li>\n<li>OpenAI API key (pay-as-you-go, minimal cost for testing)</li>\n<li>Tavily API key (free tier available at tavily.com)</li>\n<li>Basic understanding of what an API is</li>\n</ul>\n\n<h2>Understanding the Architecture Before Writing Code</h2>\n<p>Before touching code, understand the architecture. This mental model will help you debug issues and extend the system.</p>\n\n<h3>The ReAct Loop</h3>\n<p>Our agent uses the ReAct pattern (Reasoning + Acting). The loop works like this:</p>\n<ol>\n<li><strong>Observe</strong> \u2014 the agent receives the goal and any previous context</li>\n<li><strong>Think</strong> \u2014 the LLM reasons about what step to take next</li>\n<li><strong>Act</strong> \u2014 the agent executes the chosen tool with specific inputs</li>\n<li><strong>Observe result</strong> \u2014 the agent sees what the tool returned</li>\n<li><strong>Repeat</strong> \u2014 continue until the goal is achieved</li>\n</ol>\n<p>This loop can run 5, 10, or 20 times depending on task complexity. Each iteration, the agent has full context of everything that happened before, so it can build understanding progressively.</p>\n\n<h3>The Components</h3>\n<ul>\n<li><strong>LLM (GPT-4o)</strong> \u2014 the reasoning brain that decides what to do</li>\n<li><strong>Tools</strong> \u2014 actions the agent can take (web search)</li>\n<li><strong>Memory</strong> \u2014 the conversation history that accumulates during the agent's work</li>\n<li><strong>Structured output parser</strong> \u2014 forces the final result into a consistent format</li>\n<li><strong>FastAPI wrapper</strong> \u2014 makes the agent accessible via HTTP endpoint</li>\n</ul>\n\n<h2>Setting Up the Project</h2>\n\n<h3>Project Structure</h3>\n<pre><code>research_agent/\n\u251c\u2500\u2500 main.py              # FastAPI app and endpoints\n\u251c\u2500\u2500 agent.py             # Core agent logic\n\u251c\u2500\u2500 tools.py             # Tool definitions\n\u251c\u2500\u2500 schemas.py           # Pydantic models\n\u251c\u2500\u2500 config.py            # Configuration and env vars\n\u251c\u2500\u2500 requirements.txt\n\u2514\u2500\u2500 .env</code></pre>\n\n<h3>Install Dependencies</h3>\n<pre><code>pip install langchain langchain-openai langgraph tavily-python fastapi uvicorn pydantic python-dotenv httpx</code></pre>\n\n<h3>Environment Setup</h3>\n<pre><code># .env file\nOPENAI_API_KEY=sk-your-key-here\nTAVILY_API_KEY=tvly-your-key-here\nAGENT_MAX_ITERATIONS=10\nDEBUG=true</code></pre>\n\n<h2>Building the Foundation \u2014 config.py</h2>\n\n<pre><code>from pydantic_settings import BaseSettings\nfrom functools import lru_cache\n\nclass Settings(BaseSettings):\n    openai_api_key: str\n    tavily_api_key: str\n    agent_max_iterations: int = 10\n    debug: bool = False\n    model_name: str = \"gpt-4o\"\n    temperature: float = 0.2\n\n    class Config:\n        env_file = \".env\"\n\n@lru_cache()\ndef get_settings():\n    return Settings()\n\nsettings = get_settings()</code></pre>\n\n<h2>Defining the Data Schemas \u2014 schemas.py</h2>\n<p>Pydantic models define what data flows in and out of our agent. Defining these before building the agent logic forces clarity about what the system should produce.</p>\n\n<pre><code>from pydantic import BaseModel, Field\nfrom typing import Optional\nfrom enum import Enum\n\nclass ResearchRequest(BaseModel):\n    company_name: str = Field(..., min_length=2, max_length=200)\n    focus_area: Optional[str] = Field(None, description=\"What aspect to focus on: sales, partnerships, investment\")\n    sender_context: Optional[str] = Field(None, description=\"Brief context about who is reaching out and why\")\n\nclass CompanyResearch(BaseModel):\n    company_name: str\n    what_they_do: str = Field(..., description=\"Clear one-paragraph description of the company's business\")\n    industry: str\n    company_size: Optional[str] = Field(None, description=\"Estimated employee count or size category\")\n    key_products_services: list[str] = Field(default_factory=list)\n    recent_news: Optional[str] = Field(None, description=\"Any notable recent developments\")\n    tech_stack_hints: Optional[str] = Field(None, description=\"Technologies they appear to use\")\n    website: Optional[str]\n    founded_year: Optional[str]\n\nclass ContactInfo(BaseModel):\n    name: Optional[str]\n    role: Optional[str]\n    linkedin_url: Optional[str]\n    email_guess: Optional[str] = Field(None, description=\"Common email format if discoverable\")\n    confidence: int = Field(..., ge=1, le=10, description=\"Confidence in this contact info, 1-10\")\n\nclass ResearchOutput(BaseModel):\n    company: CompanyResearch\n    primary_contact: ContactInfo\n    outreach_email: str = Field(..., description=\"Complete personalized outreach email ready to send\")\n    outreach_subject: str = Field(..., description=\"Email subject line\")\n    key_talking_points: list[str] = Field(..., description=\"3-5 specific reasons to reach out to this company\")\n    research_quality: int = Field(..., ge=1, le=10, description=\"Self-assessed quality of research, 1-10\")\n    limitations: Optional[str] = Field(None, description=\"Any gaps or uncertainties in the research\")</code></pre>\n\n<h2>Building the Tools \u2014 tools.py</h2>\n<p>Tools are what transform an LLM into an agent. Each tool is a function the agent can call with specific inputs to get information or take actions.</p>\n\n<pre><code>from langchain_community.tools.tavily_search import TavilySearchResults\nfrom langchain.tools import tool\nfrom config import settings\nimport httpx\n\ndef get_search_tool():\n    return TavilySearchResults(\n        max_results=6,\n        search_depth=\"advanced\",\n        include_answer=True,\n        include_raw_content=False,\n        include_images=False,\n        tavily_api_key=settings.tavily_api_key,\n    )\n\n@tool\ndef search_company_website(company_name: str) -> str:\n    \"\"\"Search for a company's official website and return key information from it.\"\"\"\n    search = TavilySearchResults(max_results=3, tavily_api_key=settings.tavily_api_key)\n    results = search.invoke(f\"{company_name} official website about us\")\n    \n    if not results:\n        return f\"No website information found for {company_name}\"\n    \n    formatted = []\n    for r in results[:3]:\n        formatted.append(f\"URL: {r.get('url', 'N/A')}\")\n        formatted.append(f\"Content: {r.get('content', 'N/A')[:400]}\")\n        formatted.append(\"---\")\n    \n    return \"\n\".join(formatted)\n\n@tool\ndef search_company_news(company_name: str) -> str:\n    \"\"\"Search for recent news and developments about a company.\"\"\"\n    search = TavilySearchResults(max_results=4, tavily_api_key=settings.tavily_api_key)\n    results = search.invoke(f\"{company_name} news 2024 2025\")\n    \n    if not results:\n        return f\"No recent news found for {company_name}\"\n    \n    formatted = []\n    for r in results[:4]:\n        formatted.append(f\"Source: {r.get('url', 'N/A')}\")\n        formatted.append(f\"Content: {r.get('content', 'N/A')[:300]}\")\n        formatted.append(\"---\")\n    \n    return \"\n\".join(formatted)\n\n@tool\ndef search_leadership_team(company_name: str) -> str:\n    \"\"\"Search for the leadership team and key contacts at a company.\"\"\"\n    search = TavilySearchResults(max_results=5, tavily_api_key=settings.tavily_api_key)\n    results = search.invoke(f\"{company_name} CEO founder leadership team LinkedIn\")\n    \n    if not results:\n        return f\"No leadership information found for {company_name}\"\n    \n    formatted = []\n    for r in results[:5]:\n        formatted.append(f\"Source: {r.get('url', 'N/A')}\")\n        formatted.append(f\"Content: {r.get('content', 'N/A')[:300]}\")\n        formatted.append(\"---\")\n    \n    return \"\n\".join(formatted)\n\ndef get_all_tools():\n    return [\n        get_search_tool(),\n        search_company_website,\n        search_company_news,\n        search_leadership_team,\n    ]</code></pre>\n\n<h2>Building the Agent Core \u2014 agent.py</h2>\n\n<pre><code>from langchain_openai import ChatOpenAI\nfrom langchain_core.messages import SystemMessage, HumanMessage\nfrom langgraph.prebuilt import create_react_agent\nfrom langchain_core.output_parsers import PydanticOutputParser\nfrom schemas import ResearchOutput, ResearchRequest\nfrom tools import get_all_tools\nfrom config import settings\nimport json\nimport logging\n\nlogger = logging.getLogger(__name__)\n\nSYSTEM_PROMPT = \"\"\"You are an expert business research analyst and outreach specialist.\n\nYour mission: Given a company name, conduct thorough research and produce a complete, actionable intelligence report.\n\nRESEARCH PROCESS:\n1. Start with searching the company's official website to understand what they do\n2. Search for recent news and developments \n3. Search for their leadership team and key decision makers\n4. Use general search for any gaps in your understanding\n5. Synthesize everything into a structured output\n\nOUTREACH EMAIL REQUIREMENTS:\n- Opening: Reference something SPECIFIC you found about the company (recent news, product, achievement)\n- Body: Clearly explain what value you offer and why it is relevant to THIS company specifically\n- Close: Clear, low-friction call to action (15-minute call, not \"let me know if interested\")\n- Tone: Professional but human \u2014 not corporate robot speak\n- Length: 120-180 words maximum. Shorter is better.\n- Never mention you researched them \u2014 it feels creepy\n\nIMPORTANT:\n- Only include information you actually found. Do not fabricate company details.\n- If you cannot find something, note it in the limitations field\n- Rate your research quality honestly \u2014 a 6/10 with noted limitations is better than a false 10/10\n- The email should read like it was written by a thoughtful human who knows the company, not a template\"\"\"\n\ndef create_agent():\n    llm = ChatOpenAI(\n        model=settings.model_name,\n        temperature=settings.temperature,\n        openai_api_key=settings.openai_api_key,\n    )\n    \n    tools = get_all_tools()\n    llm_with_tools = llm.bind_tools(tools)\n    \n    agent = create_react_agent(\n        model=llm_with_tools,\n        tools=tools,\n        state_modifier=SystemMessage(content=SYSTEM_PROMPT),\n    )\n    \n    return agent, llm\n\nasync def research_company(request: ResearchRequest) -> ResearchOutput:\n    agent, llm = create_agent()\n    \n    user_message = f\"\"\"Research this company and produce a complete intelligence report:\n\nCompany: {request.company_name}\n{\"Focus area: \" + request.focus_area if request.focus_area else \"\"}\n{\"Sender context: \" + request.sender_context if request.sender_context else \"\"}\n\nConduct thorough research using the available tools, then provide a complete structured report.\"\"\"\n\n    logger.info(f\"Starting research for: {request.company_name}\")\n    \n    result = await agent.ainvoke({\n        \"messages\": [HumanMessage(content=user_message)]\n    })\n    \n    final_message = result[\"messages\"][-1].content\n    logger.info(f\"Agent completed research. Extracting structured output...\")\n    \n    parser = PydanticOutputParser(pydantic_object=ResearchOutput)\n    \n    extraction_prompt = f\"\"\"Extract structured research data from this agent report.\n\nAgent Report:\n{final_message}\n\nReturn a complete JSON object matching the ResearchOutput schema exactly.\nFor any fields where information was not found, use null.\nThe outreach_email must be complete and ready to send.\n\n{parser.get_format_instructions()}\"\"\"\n\n    structured_response = await llm.ainvoke([\n        SystemMessage(content=\"You extract structured data from research reports. Return only valid JSON.\"),\n        HumanMessage(content=extraction_prompt)\n    ])\n    \n    text = structured_response.content\n    if \"```json\" in text:\n        text = text.split(\"```json\")[1].split(\"```\")[0].strip()\n    elif \"```\" in text:\n        text = text.split(\"```\")[1].split(\"```\")[0].strip()\n    \n    output = ResearchOutput.model_validate_json(text)\n    logger.info(f\"Research complete. Quality score: {output.research_quality}/10\")\n    \n    return output</code></pre>\n\n<h2>Building the API \u2014 main.py</h2>\n\n<pre><code>from fastapi import FastAPI, HTTPException, BackgroundTasks\nfrom fastapi.middleware.cors import CORSMiddleware\nfrom schemas import ResearchRequest, ResearchOutput\nfrom agent import research_company\nfrom config import settings\nimport logging\nimport time\n\nlogging.basicConfig(\n    level=logging.DEBUG if settings.debug else logging.INFO,\n    format=\"%(asctime)s - %(name)s - %(levelname)s - %(message)s\"\n)\n\napp = FastAPI(\n    title=\"Company Research Agent API\",\n    description=\"AI-powered company research and outreach generation\",\n    version=\"1.0.0\"\n)\n\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=[\"http://localhost:3000\", \"http://localhost:3001\"],\n    allow_credentials=True,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],\n)\n\n@app.get(\"/health\")\nasync def health_check():\n    return {\"status\": \"ok\", \"model\": settings.model_name}\n\n@app.post(\"/research\", response_model=ResearchOutput)\nasync def research_endpoint(request: ResearchRequest):\n    start_time = time.time()\n    \n    try:\n        result = await research_company(request)\n        elapsed = time.time() - start_time\n        print(f\"Research completed in {elapsed:.1f}s\")\n        return result\n    except Exception as e:\n        print(f\"Research failed: {str(e)}\")\n        raise HTTPException(status_code=500, detail=str(e))\n\n@app.post(\"/research/batch\")\nasync def batch_research(companies: list[str], background_tasks: BackgroundTasks):\n    if len(companies) > 10:\n        raise HTTPException(status_code=400, detail=\"Maximum 10 companies per batch\")\n    \n    results = []\n    for company in companies:\n        request = ResearchRequest(company_name=company)\n        result = await research_company(request)\n        results.append(result)\n    \n    return {\"results\": results, \"count\": len(results)}</code></pre>\n\n<h2>Running and Testing</h2>\n\n<pre><code>uvicorn main:app --reload --port 8000</code></pre>\n\n<p>Test with curl:</p>\n<pre><code>curl -X POST http://localhost:8000/research   -H \"Content-Type: application/json\"   -d '{\n    \"company_name\": \"Notion\",\n    \"focus_area\": \"partnerships\",\n    \"sender_context\": \"We build custom Notion integrations for enterprise teams\"\n  }'</code></pre>\n\n<h2>Key Lessons From Building This</h2>\n\n<h3>Prompt Engineering Is the Real Work</h3>\n<p>The code is straightforward. The system prompt is where the quality of outputs is determined. I went through 8 iterations of the system prompt before the email drafts were consistently good. Small wording changes produce dramatically different outputs. Document every prompt iteration and what changed.</p>\n\n<h3>Structured Output Extraction Is Separate From Agent Reasoning</h3>\n<p>The agent reasons and produces a rich text output. A separate LLM call extracts structured data from that output. These are two different tasks that benefit from separation. Trying to force the agent to produce structured JSON while also reasoning often degrades both the reasoning quality and the JSON validity.</p>\n\n<h3>Tool Design Matters More Than Tool Count</h3>\n<p>Four well-designed, specific tools outperform ten generic tools. The agent needs to understand exactly when to use each tool. Generic \"search\" tools lead to redundant searches and poor coverage. Specific tools like \"search_leadership_team\" give the agent clear intent and better results.</p>\n\n<h3>Always Add Iteration Limits</h3>\n<p>Without iteration limits, agents can loop indefinitely trying to find information that does not exist. Set max_iterations at the model level and add timeout handling at the API level. For this use case, 10 iterations is sufficient for thorough research.</p>\n\n<h2>Extending the Agent</h2>\n<p>Natural next steps for this system:</p>\n<ul>\n<li><strong>CRM Integration</strong> \u2014 automatically log research results to HubSpot or Salesforce</li>\n<li><strong>Email Integration</strong> \u2014 draft emails directly in Gmail via API</li>\n<li><strong>Batch Processing</strong> \u2014 research 50 companies overnight</li>\n<li><strong>Memory System</strong> \u2014 remember companies already researched and contacted</li>\n<li><strong>Quality Feedback Loop</strong> \u2014 track which emails get responses and use that signal to improve prompts</li>\n</ul>",
+      "coverImage": null,
+      "tags": "[\"Agentic AI\",\"Python\",\"LangChain\",\"Tutorial\",\"API\",\"OpenAI\"]",
+      "published": 1,
+      "publishedAt": 1746835200000,
+      "views": 1545,
+      "readTime": 16,
+      "createdAt": 1787738143985,
+      "updatedAt": 1789139164221
+    },
+    {
+      "id": "cmt9x4s8u0009x5fr43eohioy",
+      "title": "From Idea to Live Website in 7 Days \u2014 The Exact Process We Use at Argrowth Lab",
+      "slug": "idea-to-live-website-7-days-argrowth-process",
+      "excerpt": "Most web development projects take months and deliver frustration. Ours take 7 days and deliver results. Here is the complete, honest breakdown of exactly how we do it \u2014 every step, every tool, every decision.",
+      "content": "<h2>Why Web Projects Fail \u2014 The Honest Diagnosis</h2>\n<p>I have spoken with hundreds of business owners who had painful web development experiences before coming to Argrowth Lab. The stories are remarkably consistent. They hired a developer or agency. There was initial excitement and a signed contract. Then followed months of slow progress, unclear communication, endless revision cycles, scope debates, and finally \u2014 a website that did not match the original vision and cost twice the original estimate.</p>\n<p>The problem is almost never technical skill. Web development is a solved problem. Building a clean, fast, professional business website is not technically difficult in 2025. The failure almost always comes from one of three process problems:</p>\n<ol>\n<li><strong>Unclear requirements at the start</strong> \u2014 developer and client have different mental pictures of what is being built</li>\n<li><strong>No defined milestones or deadlines</strong> \u2014 work expands indefinitely with no accountability</li>\n<li><strong>Feedback loops that become revision spirals</strong> \u2014 unlimited revisions with no structure lead to scope creep and resentment on both sides</li>\n</ol>\n<p>Our 7-day process is specifically designed to eliminate all three problems. Here is exactly how it works.</p>\n\n<h2>Before Day 1: The Discovery Session</h2>\n<p>Before we accept any project, we run a 45-minute discovery session. This is not optional, and it is not a sales call \u2014 it is a working meeting where we establish everything we need to build successfully.</p>\n\n<h3>The Questions We Ask Every Client</h3>\n<p><strong>Business and audience questions:</strong></p>\n<ul>\n<li>Describe your business in one sentence to someone who has never heard of it</li>\n<li>Who is your ideal customer? Be specific \u2014 not \"everyone\" or \"businesses\"</li>\n<li>What is the single most important action you want a website visitor to take?</li>\n<li>What objections do potential customers typically have before working with you?</li>\n<li>How do your best customers currently find you?</li>\n</ul>\n\n<p><strong>Content and design questions:</strong></p>\n<ul>\n<li>Do you have an existing logo? In what format?</li>\n<li>Do you have brand colors? If not, pick 3 websites whose visual style you like</li>\n<li>What pages do you need? (We provide a standard list for reference)</li>\n<li>Do you have written content ready, or do you need help creating it?</li>\n<li>What photos do you have? Professional or phone photos?</li>\n</ul>\n\n<p><strong>Technical questions:</strong></p>\n<ul>\n<li>Do you have an existing domain? Is it registered or do you need one?</li>\n<li>Do you have hosting or do you need us to set it up?</li>\n<li>Do you need a contact form? Booking system? WhatsApp integration?</li>\n<li>Do you need a blog or content management system to update the site yourself?</li>\n<li>Do you have an email list or newsletter? Do you need integration?</li>\n</ul>\n\n<h3>The Discovery Output</h3>\n<p>After the discovery session, we produce a one-page project brief that documents: the website's primary goal, the target audience, the required pages and features, the design direction, the content plan, and the exact deliverables. Client signs off on this before we begin. This document is our contract in practice \u2014 it prevents scope disputes and misaligned expectations completely.</p>\n\n<h2>Day 1: Design Foundation and Technical Setup</h2>\n<p>We never jump straight into building on Day 1. That approach leads to rebuilding.</p>\n\n<h3>Morning: Style Direction</h3>\n<p>We create a style guide that establishes the visual language of the entire project:</p>\n<ul>\n<li><strong>Color palette</strong> \u2014 primary brand color, secondary, accent, neutrals, and their exact hex codes</li>\n<li><strong>Typography</strong> \u2014 heading font, body font, their weights and sizes at different breakpoints</li>\n<li><strong>Component style</strong> \u2014 how cards look, button styles, spacing rhythm, border radius conventions</li>\n<li><strong>Tone reference</strong> \u2014 minimal/clean, bold/energetic, professional/corporate, or warm/approachable</li>\n</ul>\n<p>We share this style guide with the client by noon. They have until end of day to provide one round of feedback. Then we lock the design direction. This prevents the \"I want to try a different style\" problem that kills timelines.</p>\n\n<h3>Afternoon: Technical Architecture</h3>\n<p>While the client reviews the style guide, we set up the technical infrastructure:</p>\n<ul>\n<li>Next.js project initialization with TypeScript</li>\n<li>Tailwind CSS configuration with the client's brand colors and fonts</li>\n<li>GitHub repository with main and development branches</li>\n<li>Vercel project connected to the repository \u2014 automatic deployments from first push</li>\n<li>Development environment, linting, and formatting configuration</li>\n</ul>\n<p>By end of Day 1, the client can already see a live preview URL \u2014 even though it is just a skeleton. This visibility builds confidence and momentum.</p>\n\n<h2>Day 2: Core Pages Development</h2>\n<p>Day 2 is the highest-intensity development day. We build the structural foundation that everything else sits on.</p>\n\n<h3>Morning: Navigation and Homepage Hero</h3>\n<p>We start with the Navbar and Footer because they appear on every page \u2014 getting these right first ensures consistency across the entire site. The Navbar includes responsive mobile menu, smooth scroll navigation, and the primary call-to-action button.</p>\n<p>The Homepage Hero section gets the most attention because it is the first impression. It must communicate: who this business is, what they do, who they serve, and what to do next \u2014 in under 5 seconds of viewing. We test this with the actual copy provided by the client, not placeholder text.</p>\n\n<h3>Afternoon: Homepage Sections</h3>\n<p>We build the remaining homepage sections:</p>\n<ul>\n<li>Services or offerings section \u2014 what the business provides, clearly explained</li>\n<li>About or credibility section \u2014 who is behind the business and why trust them</li>\n<li>Social proof \u2014 testimonials, client logos, or key statistics</li>\n<li>Primary contact/lead capture section</li>\n</ul>\n<p>By end of Day 2, the full homepage is built and deployed to the preview URL. The client sees a real, working page \u2014 not a mockup.</p>\n\n<h2>Day 3: Secondary Pages and Features</h2>\n\n<h3>Standard Secondary Pages</h3>\n<p>Most business websites need: About page (expanded version of the about section), Services or Portfolio page (detailed service descriptions or work showcase), Contact page (form, map, multiple contact methods), and if applicable, a Blog setup with category filtering.</p>\n<p>We build all secondary pages on Day 3. Each page follows the same visual language established on Day 1, ensuring consistency throughout.</p>\n\n<h3>Special Feature Integration</h3>\n<p>If the project requires special features, Day 3 is when we integrate them:</p>\n<ul>\n<li><strong>Contact forms</strong> \u2014 connected to email notifications and CRM if needed</li>\n<li><strong>WhatsApp chat button</strong> \u2014 floating button with pre-filled message</li>\n<li><strong>Booking system integration</strong> \u2014 Calendly, Cal.com, or custom booking</li>\n<li><strong>Google Maps embed</strong> \u2014 for businesses with physical locations</li>\n<li><strong>Image gallery or portfolio</strong> \u2014 with lightbox and filtering</li>\n<li><strong>Newsletter signup</strong> \u2014 connected to Mailchimp, Brevo, or similar</li>\n</ul>\n<p>By end of Day 3, the client has a fully functional multi-page website on the preview URL. We send an update message at end of day inviting them to test every page and feature.</p>\n\n<h2>Day 4: Content Integration</h2>\n<p>This is the day that most projects get delayed \u2014 because clients do not have their content ready.</p>\n<p>We prepare clients for this in advance. The discovery session includes a content checklist with a deadline of Day 3 end of day. The checklist specifies exactly what we need: final text for each section (not \"will send later\"), high-resolution photos (minimum specifications provided), logo files in SVG format, social media profile URLs, and any legal pages (privacy policy, terms of service).</p>\n<p>When content arrives on time, Day 4 is smooth and fast. Real content replaces placeholder text. Client photos replace stock images. The website transforms from a designed template into their actual business presence.</p>\n<p>When content is delayed, we work with what we have and flag gaps clearly. We never hold up the timeline waiting for content \u2014 we build with placeholders and integrate content the moment it arrives.</p>\n\n<h2>Day 5: Mobile Optimization and Polish</h2>\n<p>A website is not done when it looks good on a single laptop screen. Day 5 is dedicated exclusively to polish and cross-device testing.</p>\n\n<h3>Responsive Testing Protocol</h3>\n<p>We test every page on five viewport sizes:</p>\n<ul>\n<li>375px \u2014 iPhone SE, the smallest common modern smartphone</li>\n<li>390px \u2014 iPhone 14/15</li>\n<li>430px \u2014 iPhone 14 Plus and larger Android phones</li>\n<li>768px \u2014 iPad portrait</li>\n<li>1280px and 1440px \u2014 laptop and desktop</li>\n</ul>\n<p>Every element \u2014 typography, spacing, images, forms, navigation \u2014 must be excellent on all of these. Pakistani mobile usage statistics mean mobile-first is not optional.</p>\n\n<h3>Animation and Interaction Refinement</h3>\n<p>Day 5 is when we add and refine the micro-interactions that make a website feel premium: smooth scroll behavior, entrance animations on scroll, hover states, button feedback, form validation messages, loading states. These details are the difference between a website that looks built and one that feels crafted.</p>\n\n<h3>Cross-Browser Testing</h3>\n<p>We test in Chrome, Firefox, Safari, and Edge. We pay particular attention to Safari on iOS because it has quirks that other browsers do not \u2014 particularly around font rendering, form styling, and certain CSS properties.</p>\n\n<h3>Performance Optimization</h3>\n<p>We run PageSpeed Insights on every page and address any issues below a score of 85. Common optimizations: image format conversion to WebP, font loading optimization to prevent layout shift, removing unused CSS and JavaScript, and enabling caching headers.</p>\n\n<h2>Day 6: SEO and Technical Configuration</h2>\n<p>Beautiful, fast websites that Google cannot find or understand are missed opportunities. Day 6 covers the technical SEO and configuration that makes the website discoverable and measurable.</p>\n\n<h3>On-Page SEO</h3>\n<ul>\n<li>Unique, descriptive title tags for every page (50-60 characters)</li>\n<li>Compelling meta descriptions (120-155 characters)</li>\n<li>Proper heading hierarchy \u2014 one H1 per page, logical H2/H3 structure</li>\n<li>Alt text on every image describing the content accurately</li>\n<li>Internal linking between related pages</li>\n<li>Schema markup for business information (name, address, phone, hours)</li>\n</ul>\n\n<h3>Technical SEO</h3>\n<ul>\n<li>XML sitemap generated and submitted to Google Search Console</li>\n<li>robots.txt configured to allow crawling of all relevant pages</li>\n<li>Canonical tags on pages with similar content</li>\n<li>Open Graph tags for proper social media sharing previews</li>\n<li>Twitter Card tags</li>\n<li>404 page with navigation back to main content</li>\n</ul>\n\n<h3>Analytics and Tracking</h3>\n<ul>\n<li>Google Analytics 4 installation and goal configuration</li>\n<li>Google Search Console verification and sitemap submission</li>\n<li>If applicable: Facebook Pixel, LinkedIn Insight Tag</li>\n<li>Contact form submission tracking as a conversion event</li>\n</ul>\n\n<h3>Domain and Hosting Configuration</h3>\n<ul>\n<li>Domain DNS configuration pointing to hosting</li>\n<li>SSL certificate installation and HTTPS enforcement</li>\n<li>Redirect from www to non-www (or vice versa) for consistency</li>\n<li>Backup configuration</li>\n</ul>\n\n<h2>Day 7: Client Review, Final Adjustments, and Launch</h2>\n<p>Day 7 is structured carefully to move from review to live without getting caught in endless revisions.</p>\n\n<h3>Morning: Final Review Session</h3>\n<p>We schedule a 30-minute screen-share session with the client. We go through every page together. We test the contact form live \u2014 the client sees the email arrive in their inbox in real time. We check the website on both desktop and mobile together. Any final adjustments are noted.</p>\n<p>The rule: Day 7 adjustments are limited to text changes, small visual tweaks, and bug fixes. New features or significant design changes are out of scope \u2014 they go into the next phase. This rule is established at project start and ensures the project actually reaches launch.</p>\n\n<h3>Afternoon: Final Adjustments and Launch</h3>\n<p>We implement the review notes. Final build. Final performance check. Then the DNS switch \u2014 the domain now points to the live website.</p>\n<p>We monitor the new site for the first two hours after launch to catch any issues that only appear in production: form submissions reaching the right inbox, images loading at full resolution, analytics tracking firing correctly.</p>\n\n<h2>Post-Launch: What Comes After Day 7</h2>\n<p>Launch is not the end. We provide:</p>\n<ul>\n<li><strong>30-day support period</strong> \u2014 any bugs or issues fixed within 24 hours at no charge</li>\n<li><strong>Handover documentation</strong> \u2014 written guide explaining how to update content, add blog posts, or make minor changes</li>\n<li><strong>Video walkthrough</strong> \u2014 a recorded tutorial specific to their website</li>\n<li><strong>30-day check-in call</strong> \u2014 review analytics together, identify what is working, and plan next steps</li>\n</ul>\n\n<h2>Why 7 Days Works</h2>\n<p>Parkinson's Law: work expands to fill the time available. A project with a six-month deadline will take six months. A project with a seven-day deadline, supported by a clear process and prepared client, will take seven days.</p>\n<p>The constraint forces prioritization. It forces decisions. It forces both the developer and the client to focus on what actually matters instead of pursuing perfection on details that will not move the business forward.</p>\n<p>The result is consistently better than projects with longer timelines \u2014 because the energy and focus are higher, the client is more engaged, and the momentum carries through to a strong launch rather than a slow drift toward completion.</p>\n<p>If you are a business that needs a professional website built properly and fast, this is the process we follow at Argrowth Lab. Reach out through the contact form and we will schedule your discovery session.</p>",
+      "coverImage": null,
+      "tags": "[\"Web Development\",\"Business\",\"Process\",\"AR Growth Lab\",\"Next.js\",\"Pakistan\"]",
+      "published": 1,
+      "publishedAt": 1747699200000,
+      "views": 744,
+      "readTime": 11,
+      "createdAt": 1787738143998,
+      "updatedAt": 1787738903675
+    }
+  ],
+  "resume_downloads": []
+}
